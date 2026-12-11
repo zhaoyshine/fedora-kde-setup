@@ -1,7 +1,6 @@
 shell-integration = zsh
 command = /bin/zsh
-initial-command = /home/yao/.local/bin/herdr
-
+initial-command = /usr/bin/herdr
 keybind = ctrl+a=select_all
 keybind = ctrl+w=close_surface
 keybind = ctrl+d=new_split:right
@@ -12,5 +11,5 @@ keybind = ctrl+shift+c=text:\x03
 
 scrollback-limit = 8388608
 
-working-directory = /home/yao/workspace
+working-directory = /home/x570/workspace
 

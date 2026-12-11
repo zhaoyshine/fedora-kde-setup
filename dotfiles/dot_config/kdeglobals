@@ -155,7 +155,7 @@ AutomaticLookAndFeel=false
 LookAndFeelPackage=org.kde.mac-tahoe-liquid-kde.light
 contrast=4
 frameContrast=0.2
-widgetStyle=MacTahoe
+widgetStyle=MacTahoeLight
 
 [KFileDialog Settings]
 Allow Expansion=false
