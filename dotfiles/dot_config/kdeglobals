@@ -134,7 +134,7 @@ ForegroundVisited=127,140,141
 
 [General]
 BrowserApplication=google-chrome.desktop
-ColorSchemeHash=18ad4b43d25d2594dc2b1f90f28fc1929fc4edc5
+ColorSchemeHash=fc80b9871c729ee116448a7cea2ff1e9101226ed
 TerminalApplication=/usr/bin/ghostty --gtk-single-instance=true
 TerminalService=com.mitchellh.ghostty.desktop
 XftAntialias=true
